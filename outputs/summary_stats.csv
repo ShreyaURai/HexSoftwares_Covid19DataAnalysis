@@ -1,0 +1,4 @@
+metric,mean,median,mode
+new_cases,8279.04,8395.5,4500.0
+new_deaths,138.64,129.5,56.0
+new_recoveries,7019.9,6528.5,1942.0
